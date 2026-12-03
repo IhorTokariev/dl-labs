@@ -1,0 +1,14 @@
+[project]
+name = "lab4"
+version = "0.1.0"
+description = "ЛР4. Статична квантизація ResNet18 після навчання"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.14.1",
+    "torchvision==0.29.1",
+    "onnx==1.23.2",
+    "onnxruntime==1.29.0",
+    "numpy==2.5.4",
+    "scikit-learn==1.9.1",
+    "pillow==12.3.0",
+]
