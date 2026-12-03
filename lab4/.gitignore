@@ -1,0 +1,9 @@
+artifacts/
+*.onnx
+intel_image/
+seg_train/
+seg_test/
+seg_pred/
+.venv/
+__pycache__/
+.DS_Store
